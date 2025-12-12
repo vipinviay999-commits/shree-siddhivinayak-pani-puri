@@ -1,0 +1,29 @@
+    <header>
+        <h1>Shree Siddhivinayak Pani Puri Ki Shop</h1>
+        <p>Authentic Pani Puri and Street Food Delights</p>
+    </header>
+    <section id="about">
+        <h2>About Us</h2>
+        <p>Welcome to Shree Siddhivinayak Pani Puri Ki Shop! We serve the freshest pani puri, golgappa, and other Indian street foods made with traditional recipes. Established in Indore, we're committed to quality and taste.</p>
+    </section>
+    <section id="menu">
+        <h2>Our Menu</h2>
+        <ul>
+            <li><strong>Pani Puri:</strong> ₹40 for 10 pieces - Crispy puri filled with spiced water, potatoes, and chutneys.</li>
+            <li><strong>Dahi Puri:</strong> ₹40 for 8 pieces - Puri topped with yogurt, potatoes, and tangy chutneys.</li>
+            <li><strong>Sev Puri:</strong> ₹40 for 6 pieces - Crispy puris topped with sev, chutneys, and onions.</li>
+            <li><strong>Custom Orders:</strong> Available for parties and events.</li>
+        </ul>
+    </section>
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Address: Shree Siddhivinayak Pani Puri 19 Bada Sarafa</p>
+        <p>Phone: +91-7999319634</p>
+        <p>Email: vipinvijay999@gmail.com</p>
+        <p>Hours: 9:30 PM - 2 AM Daily</p>
+    </section>
+    <footer>
+        <p>&copy; 2023 Shree Siddhivinayak Pani Puri Ki Shop. All rights reserved.</p>
+    </footer>
+</body>
+</html>
